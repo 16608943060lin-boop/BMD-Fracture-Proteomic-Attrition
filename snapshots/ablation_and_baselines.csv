@@ -1,0 +1,27 @@
+﻿Section,Protocol,Gate_Removed,N_Pool_Survivors_of_170,Surviving_Pool_Genes,N_Controls_Recovered_of_8,Recovered_Controls,Interpretation
+1_Leave_One_Gate_Out_Ablation,Strict_G1_Zheng_FDR,None,0,None,0,None,Full conjunction yields 0/170 candidates and 0/8 controls
+1_Leave_One_Gate_Out_Ablation,Strict_G1_Zheng_FDR,G1_Measured_DXA,0,None,0,None,Zero additional survivors under remaining conjunction
+1_Leave_One_Gate_Out_Ablation,Strict_G1_Zheng_FDR,G2_Morris_BH,0,None,0,None,Zero additional survivors under remaining conjunction
+1_Leave_One_Gate_Out_Ablation,Strict_G1_Zheng_FDR,G3_MultiIV_LD_Stab,0,None,0,None,Zero additional survivors under remaining conjunction
+1_Leave_One_Gate_Out_Ablation,Strict_G1_Zheng_FDR,G4_Steiger_NoTargetPAV,0,None,0,None,Zero additional survivors under remaining conjunction
+1_Leave_One_Gate_Out_Ablation,Strict_G1_Zheng_FDR,G5_Thyroid_Screen,1,PLEKHA1,0,None,Removing Gate 5 admits PLEKHA1 (thyroid gBH=0.0443)
+1_Leave_One_Gate_Out_Ablation,Strict_G1_Zheng_FDR,G3_and_G4,1,LRP4,0,None,Removing Gate 3 & 4 admits LRP4 (single-IV missense rs2306029)
+1_Leave_One_Gate_Out_Ablation,Exploratory_G1_Zheng_Nom,None,0,None,0,None,Full conjunction yields 0/170 candidates and 0/8 controls
+1_Leave_One_Gate_Out_Ablation,Exploratory_G1_Zheng_Nom,G1_Measured_DXA,0,None,0,None,Zero additional survivors under remaining conjunction
+1_Leave_One_Gate_Out_Ablation,Exploratory_G1_Zheng_Nom,G2_Morris_BH,1,SMOC2,0,None,Removing Gate 2 admits multi-IV SMOC2 (nominal Zheng FA)
+1_Leave_One_Gate_Out_Ablation,Exploratory_G1_Zheng_Nom,G3_MultiIV_LD_Stab,1,RSPO3,0,None,Removing Gate 3 admits single-IV Wald locus RSPO3
+1_Leave_One_Gate_Out_Ablation,Exploratory_G1_Zheng_Nom,G4_Steiger_NoTargetPAV,0,None,0,None,Zero additional survivors under remaining conjunction
+1_Leave_One_Gate_Out_Ablation,Exploratory_G1_Zheng_Nom,G5_Thyroid_Screen,1,PLEKHA1,0,None,Removing Gate 5 admits PLEKHA1 (thyroid gBH=0.0443)
+1_Leave_One_Gate_Out_Ablation,Exploratory_G1_Zheng_Nom,G3_and_G4,3,"LRP4, MGP, RSPO3",0,None,Zero additional survivors under remaining conjunction
+2_Four_Category_Attrition_Partition,Discovery_Pool_170,No_Eligible_cis_IV,1,JAG1,,,Mutually exclusive attrition count (1/170)
+2_Four_Category_Attrition_Partition,Discovery_Pool_170,Not_Evaluable_Missing_Outcome,3,"AKR1C4, CASP3, LRP10",,,Mutually exclusive attrition count (3/170)
+2_Four_Category_Attrition_Partition,Discovery_Pool_170,Bias_or_Pleiotropy_Flagged,112,"ACADVL, ADAMTS5, ADH1B, AFM, AKR7A2, ALDH3B1, ANGPTL4, ANXA11, ART4, ATXN3, B3GALT6, B3GNT8, BDH2, BTN3A3, C1R, C5, C9, CADM1, CCDC134, CCM2, CD109, CD14, CFHR2, CNPY3, COLEC11...",,,Mutually exclusive attrition count (112/170)
+2_Four_Category_Attrition_Partition,Discovery_Pool_170,Statistically_Unmet,54,"ADAMTSL2, ANGPTL3, ARHGAP25, ASPN, BMP7, CBL, CD55, CD68, CFL2, CILP2, CLMP, CNRIP1, COL2A1, COL6A3, COMP, CRABP2, DCTD, DPEP1, EDAR, FOXO3, FUT3, GSTM3, HBZ, HHIP, IBSP...",,,Mutually exclusive attrition count (54/170)
+2_Four_Category_Attrition_Partition,Calibration_Controls_8,No_Eligible_cis_IV,5,"CTSK, LRP5, WNT16, PTH, PTH1R",5,"CTSK, LRP5, WNT16, PTH, PTH1R",Mutually exclusive attrition count (5/8)
+2_Four_Category_Attrition_Partition,Calibration_Controls_8,Not_Evaluable_Missing_Outcome,1,SOST,1,SOST,Mutually exclusive attrition count (1/8)
+2_Four_Category_Attrition_Partition,Calibration_Controls_8,Bias_or_Pleiotropy_Flagged,2,"TNFSF11, TNFRSF11B",2,"TNFSF11, TNFRSF11B",Mutually exclusive attrition count (2/8)
+2_Four_Category_Attrition_Partition,Calibration_Controls_8,Statistically_Unmet,0,None,0,,Mutually exclusive attrition count (0/8)
+3_Four_Baseline_Pipeline_Comparison,1_Conventional_cisMR_eBMD_FDR,Baseline,164,1-IV=142; TargetPAV=69; ThyroidFail=64,1,TNFRSF11B,"Admits 164 candidates (69 Target-PAV, 64 thyroid-flagged, 142 single-IV); recovers 1/8 controls"
+3_Four_Baseline_Pipeline_Comparison,2_MR_plus_Coloc_PP_H4_ge_0.80,Baseline,6,1-IV=4; TargetPAV=3; ThyroidFail=2,0,None,"Admits 6 candidates (3 Target-PAV, 2 thyroid-flagged, 4 single-IV); recovers 0/8 controls"
+3_Four_Baseline_Pipeline_Comparison,3_MR_plus_No_Target_PAV,Baseline,95,1-IV=83; TargetPAV=0; ThyroidFail=42,2,"TNFSF11, TNFRSF11B","Admits 95 candidates (0 Target-PAV, 42 thyroid-flagged, 83 single-IV); recovers 2/8 controls"
+3_Four_Baseline_Pipeline_Comparison,4_Full_Five_Gate_Stress_Test,Baseline,0,1-IV=0; TargetPAV=0; ThyroidFail=0,0,None,"Admits 0 candidates (0 Target-PAV, 0 thyroid-flagged, 0 single-IV); recovers 0/8 controls"

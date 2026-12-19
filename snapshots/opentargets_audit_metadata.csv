@@ -1,0 +1,11 @@
+﻿Metadata_Field,Value,Description
+Open_Targets_Release_Version,26.09,Unified live Open Targets GraphQL API data release used for both pharmacology/safety curation and GWAS credible-set screening.
+API_Endpoint,https://api.platform.opentargets.org/api/v4/graphql,Open Targets Platform v4 GraphQL endpoint queried for variant credibleSets (studyTypes: [gwas]).
+Audited_Gene_Platform_Pairs,46,"Featured core candidates, Tier 2/3 comparators, site-fracture FDR audit genes, and calibration controls with sentinel cis-IVs."
+Unique_Sentinel_Variants_Queried,45,Unique sentinel rsIDs queried in Open Targets GRCh38 variant index.
+Variants_With_Ge1_CredibleSet,40,Unique sentinel variants overlapping >= 1 fine-mapped Open Targets GWAS credible set.
+Total_GWAS_CredibleSets_Scanned,4198,"Cumulative count of fine-mapped Open Targets GWAS credible sets returned across the queried sentinel variants (up to 2,000 rows per variant)."
+Inclusion_Filter,P < 5e-8 (genome-wide significant GWAS credible-set association),"Traits were mapped to 8 pre-specified domains: WHR_Adiposity, BMI (excluding sitting height and adjusted-for-BMI traits), Anthropometry_Skeletal, SHBG_SexHormone, eGFR_Kidney, T2D_Glycemic, Lipids, and Neuro_AD."
+Multiple_Testing_Policy,Pre-filtered GWS threshold (P < 5e-8); no secondary BH adjustment,Screening is descriptive over already genome-wide significant credible-set traits rather than a de novo discovery PheWAS.
+Missing_Value_Encoding,No_GWS_Hit / No_GWS_Flag / Not_reported / Not_applicable / Missing_source,Zero unexplained blank cells retained in audit exports.
+Methodological_Disclaimer,Summary-level credible-set screening only; NOT individual-level PheWAS or causal mediation,Open Targets credible-set overlap flags plausible horizontal pleiotropy or regional LD confounding and cannot establish formal mediation without multi-IV or individual-level data.

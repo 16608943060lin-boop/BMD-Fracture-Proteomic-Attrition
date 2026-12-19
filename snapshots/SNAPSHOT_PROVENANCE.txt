@@ -1,0 +1,5 @@
+Open Targets Platform Credible-Set Snapshot Provenance
+Release: 26.09
+Snapshot Date: 2026-12-18
+Scope: Selective screening of 45 lead variants across 40 unique genes (46 gene-exposure pairs; 31/170 non-control pool genes; 4,198 credible sets scanned).
+Disclaimer: Summary-level credible-set risk screening only; not full-pool individual-level PheWAS or causal mediation testing.
