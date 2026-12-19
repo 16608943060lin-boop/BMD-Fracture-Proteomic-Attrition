@@ -1,0 +1,8 @@
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.0.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+python-docx==1.2.0
+pyliftover==0.4.1
+Pillow==13.0.0
